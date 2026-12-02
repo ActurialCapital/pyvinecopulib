@@ -4,8 +4,7 @@
 	shallow = true
 [submodule "lib/vinecopulib"]
 	path = lib/vinecopulib
-  url = https://github.com/vinecopulib/vinecopulib.git
-	shallow = true
+	url = https://github.com/ActurialCapital/vinecopulib.git
 [submodule "lib/kde1d"]
 	path = lib/kde1d
 	url = https://github.com/vinecopulib/kde1d-cpp
